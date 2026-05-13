@@ -1,0 +1,6 @@
+interface:
+  display_name: "Bilibili Subtitle"
+  short_description: "Fetch B站 subtitles as JSON by default"
+  default_prompt: "Use $bilibili-subtitle to extract this Bilibili video's subtitles as JSON."
+policy:
+  allow_implicit_invocation: true
